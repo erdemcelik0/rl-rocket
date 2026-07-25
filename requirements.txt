@@ -1,0 +1,6 @@
+gymnasium[box2d]
+swig
+stable-baselines3
+numpy
+pygame
+torch

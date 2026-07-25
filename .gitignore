@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+tb_logs/
+*.log
+models/*/checkpoints/
+models/*/evaluations.npz
+.idea/
+.claude/
